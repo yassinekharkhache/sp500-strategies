@@ -1,0 +1,7 @@
+fold,set,AUC,Accuracy,LogLoss
+1,train,0.52,0.5289,0.6911
+1,validation,0.5153,0.5246,0.6918
+2,train,0.521,0.5263,0.6913
+2,validation,0.5142,0.4995,0.695
+3,train,0.5282,0.5207,0.6921
+3,validation,0.5226,0.509,0.6931

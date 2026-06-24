@@ -1,0 +1,9 @@
+Selected Model Pipeline
+========================================
+
+Hyperparameters: {'C': 0.01, 'model': 'lr'}
+
+Steps:
+  imputer: SimpleImputer(strategy='median')
+  scaler: StandardScaler()
+  clf: LogisticRegression(C=0.01, max_iter=1000, random_state=42)

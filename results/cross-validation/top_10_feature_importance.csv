@@ -1,0 +1,4 @@
+fold,feature_1,importance_1,feature_2,importance_2,feature_3,importance_3,feature_4,importance_4,feature_5,importance_5,feature_6,importance_6,feature_7,importance_7,feature_8,importance_8,feature_9,importance_9
+1,macd_signal,0.089185,rsi,0.088659,macd,0.072415,bb_pband,0.037056,bb_width,0.016044,macd_diff,0.008457,bb_upper,0.001944,bb_middle,0.001834,bb_lower,0.001612
+2,rsi,0.067052,bb_width,0.029696,bb_pband,0.017111,macd_signal,0.012034,macd,0.008755,macd_diff,0.008486,bb_lower,0.008419,bb_middle,0.003752,bb_upper,0.000471
+3,bb_pband,0.089126,macd_signal,0.006207,macd_diff,0.005015,rsi,0.003705,bb_lower,0.003646,macd,0.003042,bb_width,0.002864,bb_middle,0.002612,bb_upper,0.001676
