@@ -38,7 +38,10 @@ project
 
 ## Setup
 
+go to repo root and type:
 ```bash
+python3 -m venv venv
+source ./venv/bin/activate
 pip install -r requirements.txt
 ```
 
