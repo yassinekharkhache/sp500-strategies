@@ -52,6 +52,7 @@ def build_feature(stocks_path: str) -> pd.DataFrame:
     full = full.reset_index().set_index(["ticker", "date"]).sort_index()
     keep = [c for c in FEATURE_COLS if c in full.columns] + ["target"]
     full = full[keep]
+    full.dropna(inplace=True)
     return full
 
 def load_paths():

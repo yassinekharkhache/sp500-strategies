@@ -1,4 +1,11 @@
 fold,feature_1,importance_1,feature_2,importance_2,feature_3,importance_3,feature_4,importance_4,feature_5,importance_5,feature_6,importance_6,feature_7,importance_7,feature_8,importance_8,feature_9,importance_9
-1,macd_signal,0.089185,rsi,0.088659,macd,0.072415,bb_pband,0.037056,bb_width,0.016044,macd_diff,0.008457,bb_upper,0.001944,bb_middle,0.001834,bb_lower,0.001612
-2,rsi,0.067052,bb_width,0.029696,bb_pband,0.017111,macd_signal,0.012034,macd,0.008755,macd_diff,0.008486,bb_lower,0.008419,bb_middle,0.003752,bb_upper,0.000471
-3,bb_pband,0.089126,macd_signal,0.006207,macd_diff,0.005015,rsi,0.003705,bb_lower,0.003646,macd,0.003042,bb_width,0.002864,bb_middle,0.002612,bb_upper,0.001676
+1,macd,0.201366,macd_diff,0.191407,bb_pband,0.135975,bb_upper,0.113235,bb_middle,0.104126,bb_lower,0.092549,rsi,0.059211,bb_width,0.055504,macd_signal,0.046626
+2,bb_middle,0.330912,bb_pband,0.213224,bb_lower,0.106957,bb_upper,0.082357,bb_width,0.07869,rsi,0.062551,macd_signal,0.044047,macd,0.041775,macd_diff,0.039488
+3,bb_lower,0.246898,bb_upper,0.125239,bb_pband,0.117271,bb_width,0.113361,rsi,0.101096,bb_middle,0.09391,macd,0.077219,macd_signal,0.064286,macd_diff,0.06072
+4,bb_pband,0.18966,bb_middle,0.143057,bb_lower,0.136092,macd_signal,0.116297,bb_upper,0.090168,bb_width,0.089971,rsi,0.081894,macd,0.077368,macd_diff,0.075492
+5,bb_lower,0.168605,bb_pband,0.12087,bb_upper,0.118451,bb_width,0.112025,bb_middle,0.110771,macd_diff,0.10636,rsi,0.104412,macd_signal,0.087849,macd,0.070657
+6,bb_lower,0.239187,bb_middle,0.222911,bb_pband,0.103505,bb_upper,0.082071,bb_width,0.077499,rsi,0.071771,macd_signal,0.071605,macd,0.069772,macd_diff,0.061677
+7,bb_lower,0.219185,macd_signal,0.128272,bb_middle,0.115488,macd_diff,0.101031,rsi,0.095135,bb_pband,0.092498,bb_upper,0.089188,bb_width,0.084325,macd,0.074878
+8,bb_middle,0.237242,bb_pband,0.143034,bb_upper,0.103795,bb_lower,0.097127,bb_width,0.093838,macd,0.093663,macd_signal,0.079168,rsi,0.077616,macd_diff,0.074518
+9,bb_middle,0.178635,bb_pband,0.151914,bb_lower,0.130525,bb_width,0.119622,macd_signal,0.09216,bb_upper,0.092002,rsi,0.088427,macd,0.073704,macd_diff,0.073011
+10,bb_upper,0.211353,bb_lower,0.121659,bb_middle,0.111058,bb_pband,0.108121,macd_signal,0.101356,macd_diff,0.089334,bb_width,0.086297,macd,0.085747,rsi,0.085075

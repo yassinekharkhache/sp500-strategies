@@ -24,33 +24,40 @@ CV_DIR = os.path.join(BASE, "results", "cross-validation")
 
 os.makedirs(CV_DIR, exist_ok=True)
 
-N_FOLDS = 11
+N_FOLDS = 10
 
 
 def blocking_time_series_split(dates: np.ndarray, n_splits: int = 10):
-    """
-    Blocking cross-validation on an array of unique sorted dates.
-    Each fold: train on block k, validate on block k+1 (no overlap).
-    Returns list of (train_dates, val_dates).
-    """
-    n = len(dates)
-    block_size = n // n_splits
-
+    first_fold_size = 524
+    n = len(dates) - (first_fold_size+41)
+    print("number of days: ", n)
+    block_size = (n // (n_splits))
+    print("block size: ",block_size)
     splits = []
+
+    splits.append((dates[:first_fold_size],dates[first_fold_size:(first_fold_size+41)]))
+    
+    count_train_dates = first_fold_size
+    count_validation_dates = 41
     for i in range(n_splits):
-        train_start = (i * block_size)
-        train_end   = train_start + block_size
-        val_start   = train_end
-        val_end     = val_start + block_size
-
-        if val_end > n:
-            break
-
-        train_dates = dates[train_start:train_end]
-        val_dates   = dates[val_start:val_end]
-        splits.append((train_dates, val_dates))
-
+      count_train_dates += block_size;
+      count_validation_dates += block_size;
+      train_start = (i * block_size)
+      train_end = train_start + block_size
+      val_start = train_end
+      val_end = val_start + block_size
+      if val_end > n:
+          break
+      train_dates = dates[train_start+first_fold_size:train_end+first_fold_size]
+      val_dates = dates[val_start+(first_fold_size):val_end+(first_fold_size)]
+      splits.append((train_dates, val_dates))
+      
+    print(count_train_dates)
+    print(count_validation_dates)
     return splits
+
+
+
 
 # Visualise Blocking CV
 def plot_blocking_cv(splits, unique_dates, title="BlockingTimeSeriesSplit"):
