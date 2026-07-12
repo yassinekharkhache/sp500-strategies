@@ -1,8 +1,8 @@
 # SP500 Strategy – Machine Learning Backtesting
 
-## Overview
 
-A quantitative trading strategy that uses machine learning to generate a signal for beating the SP500 index.
+## time series forecasting with machine learning
+this project implements a machine learning-based backtesting framework for a long-only strategy on the S&P 500 index. The strategy uses technical indicators as features to predict the next day's return direction and generates trading signals accordingly.
 
 ## Project Structure
 
@@ -46,6 +46,7 @@ pip install -r requirements.txt
 ```
 
 Place the data files in the `data/` folder.
+You can find the data required for this project in this : [link](https://assets.01-edu.org/ai-branch/project4/project04-20221031T173034Z-001.zip)
 
 ## Execution Order
 
