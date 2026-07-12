@@ -46,7 +46,7 @@ pip install -r requirements.txt
 ```
 
 Place the data files in the `data/` folder.
-You can find the data required for this project in this : [link](https://assets.01-edu.org/ai-branch/project4/project04-20221031T173034Z-001.zip)
+You can find all the data required for this project in this : [link](https://assets.01-edu.org/ai-branch/project4/project04-20221031T173034Z-001.zip)
 
 ## Execution Order
 
